@@ -1,0 +1,19 @@
+﻿@page "/"
+@using System.ComponentModel
+@using Microsoft.AspNetCore.Mvc.Diagnostics
+@using Backend
+
+<PageTitle>Home</PageTitle>
+
+<h1>Say hello to our family!</h1>
+<DisplayInfo></DisplayInfo>
+
+@code{
+    protected override async Task OnInitializedAsync()
+    {
+        List<string> Names = new List<string> {"Barry", "Mary Ellen", "Ben", "Carolyn", "Jonah", "Jaxon", "Gracie"};
+        List<int> Ages = new List<int> {80, 76, 55, 50, 23, 19, 11};
+        Family fam = new Family(Names, Ages);
+        DisplayInfo.getFam(fam);
+    } 
+}

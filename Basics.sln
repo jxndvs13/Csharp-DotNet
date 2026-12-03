@@ -21,6 +21,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication", "WebApplic
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApp", "..\MVCStuff\WebApp\WebApp.csproj", "{A1F9FC06-79AB-4B99-B9E1-E9724E613C7E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FamilyApp", "FamilyApp\FamilyApp.csproj", "{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -139,6 +141,18 @@ Global
 		{A1F9FC06-79AB-4B99-B9E1-E9724E613C7E}.Release|x64.Build.0 = Release|Any CPU
 		{A1F9FC06-79AB-4B99-B9E1-E9724E613C7E}.Release|x86.ActiveCfg = Release|Any CPU
 		{A1F9FC06-79AB-4B99-B9E1-E9724E613C7E}.Release|x86.Build.0 = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|x64.Build.0 = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Debug|x86.Build.0 = Debug|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|x64.ActiveCfg = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|x64.Build.0 = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|x86.ActiveCfg = Release|Any CPU
+		{56777DDD-33D2-428D-98A8-F8BB6C0DF83A}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -1,0 +1,43 @@
+@using Backend
+@using Microsoft.AspNetCore.SignalR
+
+<style>
+    table {
+        border: 2px solid black;
+    }
+
+    th {
+        border: 1px solid black;
+        padding: 7px 15px;
+    }
+    
+    td {
+        border: 1px solid gray;
+        padding: 7px 15px;
+    }
+</style>
+
+<table>
+    <thead>
+        <tr>
+            <th> Family Member </th>
+            <th> Name </th>
+            <th> Age </th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (int i = 0; i < fam.Titles.Count; i++)
+        {
+            <tr>
+                <td> @fam.Titles[i] </td>
+                <td> @fam.Names[i] </td>
+                <td> @fam.Ages[i] </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code{
+    static Family fam;
+    public static void getFam(Family f) { fam = f; }
+}
